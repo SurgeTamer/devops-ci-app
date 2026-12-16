@@ -1,4 +1,4 @@
-name: CI — verify and publish image
+name: CI — verify and publish image #
 
 on:
   push:
